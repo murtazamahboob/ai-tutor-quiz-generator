@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-tutor-quiz-generator"
+version = "1.0.0"
+description = "AI tutor and quiz generator from scratch: rule-based quiz generation from study notes with source-line evidence, Bayesian Knowledge Tracing for per-skill mastery, SM-2 spaced repetition, named-misconception detection, adaptive question selection targeting 70% success, and a simulated-learner benchmark. Standard library only, fully offline."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+tutor = "tutor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
